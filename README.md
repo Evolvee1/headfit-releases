@@ -11,6 +11,12 @@ This repository holds only the installers and the update feed. The source is pri
 - **Windows:** run the installer. If the browser holds the file back, click the three dots next to it, then **Keep**, **Show more**, **Keep anyway**. If a blue box says Windows protected your PC, click **More info**, then **Run anyway**.
 - **macOS 14 or newer, on Apple chips (M1 and later):** open the disk image, drag Headfit onto Applications and open it there. The first time macOS refuses. Click **Done**, not Move to Trash. Then go to System Settings, Privacy & Security, scroll down, click **Open Anyway** and confirm with your password.
 
+  **Does the icon only jump in the Dock?** Then that question from macOS is waiting, maybe behind another window. This also gets rid of it: open **Terminal**, paste this line and press Enter. It tells macOS that you trust this one app. You need it once per Mac.
+
+  ```
+  pkill -9 -f Headfit.app; xattr -dr com.apple.quarantine /Applications/Headfit.app; open /Applications/Headfit.app
+  ```
+
 The files ending in `.nupkg` and `.json` on the release page belong to the updates. Headfit loads them by itself. An app taken out of them does not start.
 
 The two warnings appear because the app has no paid certificate. Your heads stay on your computer. Headfit only goes online to look for updates.
