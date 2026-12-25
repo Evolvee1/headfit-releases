@@ -6,24 +6,26 @@ This repository holds only the installers and the update feed. The source is pri
 
 ## Install it
 
-**[Download for Windows](https://github.com/Evolvee1/headfit-releases/releases/latest/download/Headfit-win-Setup.exe)**
-
-**Mac:** a fixed version is on its way. The current one does not start on every Mac, please wait for the next one.
+**[Download for Windows](https://github.com/Evolvee1/headfit-releases/releases/latest/download/Headfit-win-Setup.exe)** or **[Download for Mac](https://github.com/Evolvee1/headfit-releases/releases/latest/download/Headfit.dmg)**
 
 - **Windows:** run the installer. If the browser holds the file back, click the three dots next to it, then **Keep**, **Show more**, **Keep anyway**. If a blue box says Windows protected your PC, click **More info**, then **Run anyway**.
+- **macOS 14 or newer, on Apple chips (M1 and later):** open the disk image, drag Headfit onto Applications and open it there. The first time macOS says "Headfit" Not Opened. Click **Done** first, not Move to Trash. Only then go to System Settings, Privacy & Security, scroll down, click **Open Anyway** and confirm with your password.
+
+  **Does the icon only jump in the Dock?** First look for the question "Not Opened". It can lie behind other windows, and Open Anyway only works once it is answered. If there is no question, the check that macOS runs on every new program is stuck. **Restart the Mac** and open Headfit again, that solves it.
 
 The files ending in `.nupkg` and `.json` on the release page belong to the updates. Headfit loads them by itself. An app taken out of them does not start.
 
-The warnings appear because the app has no paid certificate. Your heads stay on your computer. Headfit only goes online to look for updates.
+The two warnings appear because the app has no paid certificate. Your heads stay on your computer. Headfit only goes online to look for updates.
 
 ## Update it
 
-Headfit looks for a new version at every start. Click **Update to …** when it appears. It loads while you work. To install it, close all Headfit windows and start Headfit again.
+Headfit looks for a new version at every start, and when you press the button under Options, **Version**. Click **Update to …** when it appears. It loads while you work. To install it, close all Headfit windows and start Headfit again.
 
 ## Fit a head
 
-1. **Open** the clean head on the left and the high-poly on the right. OBJ, FBX, GLB, PLY and STL work.
+0. **With a preset**, a file ending in `.headfit`, drop it into the window once. From then on Headfit starts with that clean head and its points. Drop the high-poly anywhere, click the numbered spots on the right side, and go on with step 3.
+1. **Open** the clean head on the left and the high-poly on the right, or drop the files there. Both at once works too: the one with more vertices becomes the high-poly. OBJ, FBX, GLB, PLY and STL work.
 2. **Click** a spot on the clean head, then the same spot on the high-poly. Eye corners, lids, nostrils, nose tip, mouth corners, chin and ears matter most. 8 pairs are enough to fit, 20 are better.
 3. **Fit head.** Check the result with **Lines** and **Gap map**.
 4. **Export OBJ.**
-5. **Save points**, so the next high-poly only needs clicks on the right side.
+5. Always the same clean head? Options, **Save as preset**. The file holds the head, its points and the options. Give it to others, they drop it in once.
