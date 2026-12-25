@@ -28,4 +28,9 @@ Headfit looks for a new version at every start, and when you press the button un
 2. **Click** a spot on the clean head, then the same spot on the high-poly. Eye corners, lids, nostrils, nose tip, mouth corners, chin and ears matter most. 8 pairs are enough to fit, 20 are better.
 3. **Fit head.** Check the result with **Lines** and **Gap map**.
 4. **Export OBJ.**
-5. Always the same clean head? Options, **Save as preset**. The file holds the head, its points and the options. Give it to others, they drop it in once.
+5. **Save** the project (Ctrl+S, on a Mac Cmd+S). One `.hfit` file holds both heads, points, mask, options and the result. The start page lists your recent projects, and **Project**, **New** goes on with the next character. What you did not save before you closed Headfit is on that list as well.
+6. Always the same clean head? Options, **Save as preset**. The file holds the head, its points, the mask and the options, and Headfit starts with it from then on. Give it to others, they drop it in once.
+
+**Leave parts out:** press **Mask** (M). **Brush** (B) paints, **Loop** (L) takes the edge loop under the mouse (Alt+click does it with every tool), **Fill** (G) fills the area inside of a masked loop. Shift takes away. Masked parts keep their shape and follow their surroundings. **Feather** sets how far the fit fades in around them, so that no hard edge is left.
+
+**Look around:** drag turns the head, right drag moves it, the wheel zooms. **Reset view** (F) brings everything back. Click the coloured balls or press 1 for the front, 3 for the right, 7 for the top, with Shift the opposite side, as on Blender's number pad. Shift+drag jumps from side to side.
