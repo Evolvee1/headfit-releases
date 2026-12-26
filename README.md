@@ -1,6 +1,6 @@
 # Headfit
 
-Fits a clean head, such as a MetaHuman head, onto a high-poly head. You click matching spots on both, press Fit, and get the clean head in its new shape. Every vertex, their order and the UVs stay as they are.
+Fits a clean head, such as a MetaHuman head, onto a high-poly head. Headfit finds matching spots on both, or you click them. Press Fit, and you get the clean head in its new shape. Every vertex, their order and the UVs stay as they are.
 
 This repository holds only the installers and the update feed. The source is private.
 
@@ -21,13 +21,32 @@ The two warnings appear because the app has no paid certificate. Your heads stay
 
 Headfit looks for a new version at every start, and when you press the button under Options, **Version**. Click **Update to …** when it appears. It loads while you work. To install it, close all Headfit windows and start Headfit again.
 
-## Fit a head
+## The quick way
+
+With your clean head and its points on the left, as Headfit starts once you have opened a preset (step 0 further down):
+
+1. Drop the high-poly into the window.
+2. **Find points.** After a few seconds all points stand on it. Rings are points that nobody has checked yet. Drag the ones that are off, the corners of the mouth are worth a look.
+3. **Fit head.** Then hold **C**: the high-poly stands in place of the fitted head, so you see how alike they are.
+4. **Export all…** puts the fitted head, the high-poly for baking and every map into one folder.
+
+## Many heads at once
+
+1. Put the scans into one folder. Have the clean head with its points open, and set what should count for all of them: the options, the mask, 2K or 4K, Clean up.
+2. **Project**, **Whole folder…**, and choose that folder. Take the tick away from scans you do not want. What was done before has none.
+3. **Start.** Headfit does the points, the fit, the maps and the export for one after the other, about a minute for each. You can work in other programs meanwhile. **Stop** ends it, and what is finished stays.
+4. Everything lies beside your scans in the folder **Headfit**, one folder for each head: the fitted head, the high-poly for baking, the maps and the project.
+5. Green is done. Orange wants a look and says why. Red was not done and says why. Click a head to open it, correct it, save, and press **Export all…**: it goes into the same folder.
+
+Your scans never change. Files from before are only replaced if you tick a head that was done already.
+
+## Fit a head, step by step
 
 0. **With a preset**, a file ending in `.headfit`, drop it into the window once. From then on Headfit starts with that clean head and its points. Drop the high-poly anywhere, click the numbered spots on the right side, and go on with step 3.
 1. **Open** the clean head on the left and the high-poly on the right, or drop the files there. Both at once works too: the one with more vertices becomes the high-poly. OBJ, FBX, GLB, PLY and STL work.
 2. **Click** a spot on the clean head, then the same spot on the high-poly. Eye corners, lids, nostrils, nose tip, mouth corners, chin and ears matter most. 8 pairs are enough to fit, 20 are better.
 3. **Fit head.** Check the result with **Lines** and **Gap map**.
-4. **Export OBJ.**
+4. **Export all…** for the head, the high-poly for baking and all maps in one folder, or **Export OBJ** for the head alone.
 5. **Save** the project (Ctrl+S, on a Mac Cmd+S). One `.hfit` file holds both heads, points, mask, options, the color and the result. It opens on Windows and on a Mac alike: copy it over, then **Project**, **Open**, or drop it into the window. Use the same version of Headfit on both. The start page lists your recent projects, and **Project**, **New** goes on with the next character. What you did not save before you closed Headfit is on that list as well.
 6. Always the same clean head? Options, **Save as preset**. The file holds the head, its points, the mask and the options, and Headfit starts with it from then on. Give it to others, they drop it in once.
 
@@ -39,7 +58,7 @@ Headfit looks for a new version at every start, and when you press the button un
 
 **Color, if you want it:** a high-poly with a texture shows up in its colors, which helps with placing points too. The tick **Color** above it switches to grey. After the fit, the tab **Color** shows your head with the color of the high-poly, in its own UVs. **Export color** saves it as a PNG in 2K or 4K. **Clean up** turns clothes at the neck into skin and leaves the eye sockets black. From Tripo take the GLB: it has the picture inside, the FBX often only names it. Is the high-poly open already, or the head fitted? Press **Add color** and choose the picture or the GLB, or drop the picture into the window. The fit stays as it is.
 
-**Look at the maps:** a GLB often brings more than its color. The switch at the top left of both views shows everything together (**Combined**) or one map alone, exactly as it is in its picture: **Base color**, **Normal**, **Roughness**, **Metallic**, **Occlusion**. It is one switch for both heads, so that you can compare them. The green button saves the map you see. The normal map is made for Unreal, green points down in it. A project from before 0.7.0 only has the color: press **Change…** above the high-poly and choose its GLB again. The fit stays.
+**Look at the maps:** a GLB often brings more than its color. The switch at the top left of both views shows everything together (**Combined**) or one map alone, exactly as it is in its picture: **Base color**, **Normal**, **Roughness**, **Metallic**, **Occlusion**. It is one switch for both heads, so that you can compare them. The button **Export …** beside it saves the map you see, **Export all…** saves all of them. The normal map is made for Unreal, green points down in it. A project from before 0.7.0 only has the color: press **Change…** above the high-poly and choose its GLB again. The fit stays.
 
 **Light:** the menu at the top right puts both heads into real surroundings: **Studio**, **Daylight**, **Sunset** or **Cloudy**. There you see how the skin shines and how deep the pores are. **Turn** moves the light around the heads, and so does a drag with Shift and the right mouse button. **Open HDRI** takes your own .hdr or .exr, such as those from [Poly Haven](https://polyhaven.com/hdris), or drop one into the window. The small x takes it off the list again. **Standard** is the plain light that Headfit starts with.
 
@@ -47,7 +66,9 @@ Headfit looks for a new version at every start, and when you press the button un
 
 **Save picture:** at the end of the menu Light, for either head. It saves what you see there, large, without the interface and with nothing behind the head, as a PNG.
 
-**Is it done yet?** While something is exported or saved, a card at the bottom right shows how far it is. Then it says that it is done, with the name, the size and the folder of the file. It stays there until your next click.
+**Is it done yet?** While something is exported or saved, a card at the bottom right shows how far it is. Then it says that it is done, with the name, the size and the folder of the file. It stays there until your next click. Leave Headfit open until then. If you close it before that, it stays open once and tells you.
+
+**After a crash:** while you work, Headfit keeps a copy by itself, whenever you pause for a few seconds and at least every two minutes. If it was not closed properly, the next start says so and has your work first on the list. Your own files are never touched, only you save those. The dot beside the name still means that you have not saved yet. Rest the mouse on the name to see when the last copy was made.
 
 **It stays:** what you choose in the menu Light is on again in the next session, and so are the other settings of the window: Color, Turn together, the brush, Clean up and the size of the maps. Mirror and the options of the fit belong to each project.
 
