@@ -43,6 +43,10 @@ Headfit looks for a new version at every start, and when you press the button un
 
 **Light:** the menu at the top right puts both heads into real surroundings: **Studio**, **Daylight**, **Sunset** or **Cloudy**. There you see how the skin shines and how deep the pores are. **Turn** moves the light around the heads, and so does a drag with Shift and the right mouse button. **Open HDRI** takes your own .hdr or .exr, such as those from [Poly Haven](https://polyhaven.com/hdris), or drop one into the window. The small x takes it off the list again. **Standard** is the plain light that Headfit starts with.
 
+**Matcaps:** in the same menu there are eight balls: **Grey**, **Clay**, **Red wax**, **Skin**, **Porcelain**, **Dark metal**, **Bronze** and **Zebra**. A click puts one onto both heads. Its light is painted in, so nothing has to be set, and you see the shape at a glance. **Zebra** shows how smoothly a surface flows: a kink in a stripe is a kink in the head. **Open matcap** takes one of your own, the picture of a ball as PNG or JPG. **Lines** hides the mesh. **Normal map** puts the fine detail of the scan onto the fitted head, for a high-poly with its textures. A head in its colors takes them off for a matcap. A click on **Standard** or any other light brings them back.
+
+**Save picture:** at the end of the menu Light, for either head. It saves what you see there, large, without the interface and with nothing behind the head, as a PNG.
+
 **Baking in Substance Painter:** the fitted head and the file of your scan lie in different places and sizes, so a baker finds nothing and the normal map stays blank. Press **Export high-poly** at the bottom of the right view: the same scan, at the place and size of the fitted head. Take the exported OBJ as the mesh of the project and this file under **High definition meshes**. Its own file does not change.
 
 **Look around:** drag turns the head, right drag moves it, the wheel zooms. **Reset view** (F) brings everything back. Click the coloured balls or press 1 for the front, 3 for the right, 7 for the top, with Shift the opposite side, as on Blender's number pad. Shift+drag jumps from side to side.
