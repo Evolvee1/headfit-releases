@@ -47,6 +47,8 @@ Headfit looks for a new version at every start, and when you press the button un
 
 **Save picture:** at the end of the menu Light, for either head. It saves what you see there, large, without the interface and with nothing behind the head, as a PNG.
 
+**It stays:** what you choose in the menu Light is on again in the next session, and so are the other settings of the window: Color, Turn together, the brush, Clean up and the size of the maps. Mirror and the options of the fit belong to each project.
+
 **Baking in Substance Painter:** the fitted head and the file of your scan lie in different places and sizes, so a baker finds nothing and the normal map stays blank. Press **Export high-poly** at the bottom of the right view: the same scan, at the place and size of the fitted head. Take the exported OBJ as the mesh of the project and this file under **High definition meshes**. Its own file does not change.
 
 **Look around:** drag turns the head, right drag moves it, the wheel zooms. **Reset view** (F) brings everything back. Click the coloured balls or press 1 for the front, 3 for the right, 7 for the top, with Shift the opposite side, as on Blender's number pad. Shift+drag jumps from side to side.
