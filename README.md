@@ -47,6 +47,8 @@ Headfit looks for a new version at every start, and when you press the button un
 
 **Save picture:** at the end of the menu Light, for either head. It saves what you see there, large, without the interface and with nothing behind the head, as a PNG.
 
+**Is it done yet?** While something is exported or saved, a card at the bottom right shows how far it is. Then it says that it is done, with the name, the size and the folder of the file. It stays there until your next click.
+
 **It stays:** what you choose in the menu Light is on again in the next session, and so are the other settings of the window: Color, Turn together, the brush, Clean up and the size of the maps. Mirror and the options of the fit belong to each project.
 
 **Baking in Substance Painter:** the fitted head and the file of your scan lie in different places and sizes, so a baker finds nothing and the normal map stays blank. Press **Export high-poly** at the bottom of the right view: the same scan, at the place and size of the fitted head. Take the exported OBJ as the mesh of the project and this file under **High definition meshes**. Its own file does not change.
