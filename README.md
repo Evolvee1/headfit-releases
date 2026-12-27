@@ -28,7 +28,7 @@ With your clean head and its points on the left, as Headfit starts once you have
 1. Drop the high-poly into the window.
 2. **Find points.** After a few seconds all points stand on it. Rings are points that nobody has checked yet. Drag the ones that are off, the corners of the mouth are worth a look.
 3. **Fit head.** Then hold **C**: the high-poly stands in place of the fitted head, so you see how alike they are.
-4. **Export all…** puts the fitted head, the high-poly for baking and every map into one folder.
+4. **Export all…** puts the fitted head, the high-poly for baking, every map and the project into one folder, called like the character. **Show in Finder** (Windows: **Show in folder**) on the card opens it.
 
 ## Many heads at once
 
@@ -38,7 +38,7 @@ With your clean head and its points on the left, as Headfit starts once you have
 4. Everything lies beside your scans in the folder **Headfit**, one folder for each head: the fitted head, the high-poly for baking, the maps and the project.
 5. Green is done. Orange wants a look and says why. Red was not done and says why. Click a head to open it, correct it, save, and press **Export all…**: it goes into the same folder.
 
-Your scans never change. Files from before are only replaced if you tick a head that was done already.
+Your scans never change. Files from before are only replaced if you tick a head that was done already. Only one Headfit window at a time can work through the same folder.
 
 ## Fit a head, step by step
 
@@ -46,8 +46,8 @@ Your scans never change. Files from before are only replaced if you tick a head 
 1. **Open** the clean head on the left and the high-poly on the right, or drop the files there. Both at once works too: the one with more vertices becomes the high-poly. OBJ, FBX, GLB, PLY and STL work.
 2. **Click** a spot on the clean head, then the same spot on the high-poly. Eye corners, lids, nostrils, nose tip, mouth corners, chin and ears matter most. 8 pairs are enough to fit, 20 are better.
 3. **Fit head.** Check the result with **Lines** and **Gap map**.
-4. **Export all…** for the head, the high-poly for baking and all maps in one folder, or **Export OBJ** for the head alone.
-5. **Save** the project (Ctrl+S, on a Mac Cmd+S). One `.hfit` file holds both heads, points, mask, options, the color and the result. It opens on Windows and on a Mac alike: copy it over, then **Project**, **Open**, or drop it into the window. Use the same version of Headfit on both. The start page lists your recent projects, and **Project**, **New** goes on with the next character. What you did not save before you closed Headfit is on that list as well.
+4. **Export all…** for the head, the high-poly for baking, all maps and the project, or **Export OBJ** for the head alone.
+5. **Save** the project (Ctrl+S, on a Mac Cmd+S). It goes into the folder of the character too. One `.hfit` file holds both heads, points, mask, options, the color and the result. It opens on Windows and on a Mac alike: copy it over, then **Project**, **Open**, or drop it into the window. Use the same version of Headfit on both. The start page lists your recent projects, and **Project**, **New** goes on with the next character. What you did not save before you closed Headfit is on that list as well.
 6. Always the same clean head? Options, **Save as preset**. The file holds the head, its points, the mask and the options, and Headfit starts with it from then on. Give it to others, they drop it in once.
 
 **Relax:** Headfit repairs lips and lids that have slipped into each other by itself after every fit. If red spots are left, press **Relax** (R) in the Fitted view. **Fix all** repairs them. Where the high-poly itself is the trouble, such as lashes melted into a lid, the skin lets go of it there and takes the form of the clean head. **Next spot** flies to the next one. Or paint: the brush gives the lines under it the flow of the clean head back, so lumps go and layers come apart. The skin lights up yellow where it moves, and the line at the bottom left says by how much. Tick **Stay on the high-poly** if the lines are only to slide along the scan. Shift does the other one of the two. Undo works here too. All of this only moves the clean head. The high-poly is the guide and never changes. Many red spots mean that points are missing there: go back to **Original**, add two or three, and fit again. A new fit starts from the points, so relax last.
@@ -67,6 +67,8 @@ Your scans never change. Files from before are only replaced if you tick a head 
 **Save picture:** at the end of the menu Light, for either head. It saves what you see there, large, without the interface and with nothing behind the head, as a PNG.
 
 **Is it done yet?** While something is exported or saved, a card at the bottom right shows how far it is. Then it says that it is done, with the name, the size and the folder of the file. It stays there until your next click. Leave Headfit open until then. If you close it before that, it stays open once and tells you.
+
+**Where is it?** The first export asks for your output folder, and only that one. Every character gets a folder of its own in there, called like its project: the fitted head, the high-poly, the maps, the pictures and the project. **Show in Finder** (Windows: **Show in folder**) on the card opens it. If a file is there already the card asks: **Replace**, or **Keep both**, then the new one gets a number. A project that lies in a folder of its own name has everything else beside it. **Options**, **Output folder** changes the place, and a tick there has every export ask, as it was up to 0.8.0.
 
 **After a crash:** while you work, Headfit keeps a copy by itself, whenever you pause for a few seconds and at least every two minutes. If it was not closed properly, the next start says so and has your work first on the list. Your own files are never touched, only you save those. The dot beside the name still means that you have not saved yet. Rest the mouse on the name to see when the last copy was made.
 
